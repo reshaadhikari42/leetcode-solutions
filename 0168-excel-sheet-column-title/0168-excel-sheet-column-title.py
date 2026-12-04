@@ -7,7 +7,7 @@ remainder 1 is A, remainder 2 is B, remainder 25 is Y, and remainder 0 is suppos
 so whenever we got remainder is 0, we force it to be 26
 '''
     def convertToTitle(self, columnNumber: int) -> str:
-        res = ''
+        res = []
         while columnNumber:
             rem = columnNumber % 26
             columnNumber = columnNumber // 26
@@ -16,7 +16,8 @@ so whenever we got remainder is 0, we force it to be 26
                 rem = 26 #forcing it to be Z
                 columnNumber = columnNumber - 1 #this is because we are decrementing the num since we took one more in remainder
             char = chr(65 + rem - 1) #because ASCII starts from 0
-            res = char + res #saves it in reverse order
+            #res = char + res saves it in reverse order but concat is a bad solution
+            res.append(char) 
 
 
-        return res
+        return ''.join(res[::-1]) #instead do this because reversing isn't bad because he digits are not long
