@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0050-powx-n) |
 | [0394-decode-string](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0394-decode-string) |
 ## Bracket Sequences
 |  |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0168-excel-sheet-column-title](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
