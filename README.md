@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [2013-detect-squares](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/2013-detect-squares) |
 ## Stack
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
+| [2013-detect-squares](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/2013-detect-squares) |
 ## String
 |  |
 | ------- |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0355-design-twitter) |
 | [0901-online-stock-span](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0901-online-stock-span) |
 | [0981-time-based-key-value-store](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
+| [2013-detect-squares](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/2013-detect-squares) |
 ## Simulation
 |  |
 | ------- |
@@ -156,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0901-online-stock-span) |
+| [2013-detect-squares](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/2013-detect-squares) |
 ## Recursion
 |  |
 | ------- |
@@ -297,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0912-sort-an-array) |
+| [2013-detect-squares](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/2013-detect-squares) |
 ## Shortest Path
 |  |
 | ------- |
