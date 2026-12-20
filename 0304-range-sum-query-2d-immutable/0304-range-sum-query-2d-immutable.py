@@ -1,4 +1,10 @@
 class NumMatrix:
+    '''
+same as prefix sum but here we use prefix matrix
+but the prefix logic is not the same. here matrix[i][j] = sum of that row upto that number and sum of col up to that number
+PS[i][j] = matrix[i][j] + PS[i-1][j] + PS[i][j-1] - PS[i-1][j-1]
+ofc check boundaries
+'''
     def __init__(self, matrix: list[list[int]]):
         row = len(matrix)
         col = len(matrix[0])
