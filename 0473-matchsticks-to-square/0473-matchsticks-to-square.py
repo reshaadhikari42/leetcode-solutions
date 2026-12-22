@@ -18,12 +18,8 @@ class Solution:
         def backtrack(i):
             if i == len(matchsticks):
                 return True
-
-            seen  = set()
             
             for j in range(4):
-                if res[j] in seen:
-                    continue
                 if res[j] + matchsticks[i] <= side:
                     res[j] += matchsticks[i]
                     if backtrack(i+1): #we keep adding at any res[j] that can add values and be <= side
