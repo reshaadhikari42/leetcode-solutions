@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1254-number-of-closed-islands](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1834-single-threaded-cpu](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2013-detect-squares](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/2013-detect-squares) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0853-car-fleet) |
 | [0912-sort-an-array](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0912-sort-an-array) |
+| [1834-single-threaded-cpu](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 ## Monotonic Stack
 |  |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0912-sort-an-array) |
+| [1834-single-threaded-cpu](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1834-single-threaded-cpu) |
 ## Tree
 |  |
 | ------- |
