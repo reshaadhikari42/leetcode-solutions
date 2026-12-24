@@ -2,7 +2,10 @@ class ListNode:
     def __init__(self, val = 0, next = None):
         self.val = val
         self.next = next
-
+    '''
+    we use singly linked list for this
+    doubly would make it easier to get the last element, but we can set head and tail together and use singly linked list as well
+    '''
 class MyCircularQueue:
     def __init__(self, k: int):
         self.dummy = ListNode()
