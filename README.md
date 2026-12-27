@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
+| [3894-traffic-signal-color](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0735-asteroid-collision) |
+| [3894-traffic-signal-color](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Data Stream
 |  |
 | ------- |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [0523-continuous-subarray-sum](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/1248-count-number-of-nice-subarrays) |
+| [3894-traffic-signal-color](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Eulerian Circuit
 |  |
 | ------- |
