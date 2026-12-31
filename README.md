@@ -304,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0051-n-queens) |
+| [0077-combinations](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0077-combinations) |
 | [0131-palindrome-partitioning](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0212-word-search-ii](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0212-word-search-ii) |
 | [0473-matchsticks-to-square](https://github.com/reshaadhikari42/leetcode-solutions/tree/master/0473-matchsticks-to-square) |
